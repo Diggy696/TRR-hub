@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/Python/TRRwebsite && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --yes 2>&1)",
+      "Bash(echo \"PATH: $PATH\")",
+      "Bash(cmd.exe:*)",
+      "Bash(echo WSL not directly accessible from bash:*)",
+      "Bash(export:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(wc:*)",
+      "Bash(ls /c/Python/TRRwebsite/*.json /c/Python/TRRwebsite/*.mjs /c/Python/TRRwebsite/*.css /c/Python/TRRwebsite/supabase/ 2>/dev/null | head -20 && echo \"---\" && ls /c/Python/TRRwebsite/supabase/ 2>/dev/null)",
+      "Bash(head:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
